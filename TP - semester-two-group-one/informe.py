@@ -30,7 +30,16 @@ AUTOS : dict[tuple] = {
 }
 # Marcas disponibles: las claves del diccionario AUTOS.
 MARCAS: tuple = tuple(AUTOS.keys())
+<<<<<<< Updated upstream
 # Calidades permitidas de un auto. Coinciden con las que precarga informe_autos().
+=======
+
+# Calidades permitidas de un auto.
+# BUG (logica): los autos ya cargados en autos.json usan la calidad "como nuevo", que NO figura en esta tupla; validar
+# con _pedir_de_tupla rechaza ese valor.
+# RECOMENDACION (Req 2 / Req 6): sumar "como nuevo" a la tupla (o migrar los datos) para que el CRUD valide lo que
+# realmente existe en el JSON.
+>>>>>>> Stashed changes
 CALIDADES: tuple = ("nuevo", "cuidado", "usado")
 # Valores permitidos para el estado, como texto (los usa el CRUD al pedir el campo).
 # Informe_autos guarda "estado" como booleano (True/False); esta tupla es la version
@@ -40,7 +49,12 @@ DISPONIBLE: tuple = ("true", "false")
 ANIOS: tuple = (2000, 2026)
 # Categorias internas de los autos.
 CATEGORIAS: tuple = ("sedan_hatchback", "suv_crossover", "pickup", "monovolumen_mpv")
+<<<<<<< Updated upstream
 # Prefijo/s de patente que corresponden a cada año (para años >= 2016).
+=======
+# Prefijos de patente que corresponden a cada anio (para anios >= 2016).
+pozo = 0
+>>>>>>> Stashed changes
 preset: dict = {
     2016: ["AA"],
     2017: ["AB"],
@@ -205,7 +219,7 @@ def informe_usuarios(
             "clave" : "1234",
             "autos_rentados" : []
         }
-        listado["4817866"] = {
+        listado["48178666"] = {
                     "nombre" : "Benjamin Nahuel Baez",
                     "clave" : "1234",
                     "autos_rentados" : []

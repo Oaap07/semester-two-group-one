@@ -65,7 +65,10 @@ def rentar_auto(usu_info, lista_usu, lista_aut, pozo):
         usuario cancela con [0].
 
     """
+<<<<<<< Updated upstream
     # Se relee el archivo para trabajar siempre sobre los datos mas recientes.
+=======
+>>>>>>> Stashed changes
     cd.open_usuarios()
     while True:
         cd.limpiar()
@@ -160,6 +163,7 @@ def rentar_auto(usu_info, lista_usu, lista_aut, pozo):
                                 # Se registra la patente elegida en los autos rentados del
                                 # usuario y se muestra el detalle de la renta.
                                 patente_elegida = patentes[int(opcion3)-1]
+<<<<<<< Updated upstream
                                 precio_unitario = lista_aut[patente_elegida]["precio"]
                                 lista_usu[usu_info[0]]["autos_rentados"].append(patente_elegida)
                                 print('--- DETALLE DE LA RENTA ---')
@@ -167,6 +171,19 @@ def rentar_auto(usu_info, lista_usu, lista_aut, pozo):
                                 print(f'Precio diario: u$d {precio_unitario:.1f}')
 
                                 # Bucle de validacion: los dias deben ser un entero mayor a 0.
+=======
+                                precio_unitario = lista_aut[patente_elegida]["precio"]                                
+                                lista_usu[usu_info[0]]["autos_rentados"].append(patente_elegida)                                
+                                # ///Detalle de la renta///
+                                print('--- DETALLE DE LA RENTA ---')
+                                # Muestra el modelo del vehiculo y la patente seleccionada
+                                print(f'vehiculo: {lista_aut[patente_elegida]["marca"]} {lista_aut[patente_elegida]["modelo"]} (patente: {patente_elegida})')
+                                # Muestra el precio diario por alquilar ese auto
+                                print(f'Precio diario: u$d {precio_unitario:.1f}')
+                                
+
+                                
+>>>>>>> Stashed changes
                                 while True:
                                     try:
                                         dias = int(input("Ingrese cuantos dias desea rentar su auto : "))
@@ -176,10 +193,16 @@ def rentar_auto(usu_info, lista_usu, lista_aut, pozo):
                                     except ValueError:
                                         print('Por favor, ingrese un numero entero valido')
                                 inf.pozo += dias * precio_unitario
+<<<<<<< Updated upstream
 
                                 # Persiste el alquiler en usuarios.json y marca el auto como
                                 # no disponible en autos.json.
                                 cd.escribir_usuario(lista_usu)
+=======
+                                
+                                cd.escribir_usuario(lista_usu)
+                                # Marca el auto como no disponible (rentado) en autos.json.
+>>>>>>> Stashed changes
                                 cd.modificar_estado_auto(patente_elegida, True)
                                 return pozo
                     except (KeyError, IndexError, TypeError, ValueError) as e: input(e)
@@ -454,7 +477,10 @@ def submenu_usuario():
 
         if opcion == "1":
             lista_aut = cd.open_autos()
+<<<<<<< Updated upstream
             # Se pasa el pozo (recaudacion acumulada) que vive en informe.py.
+=======
+>>>>>>> Stashed changes
             rentar_auto(usu_info, lista_usu, lista_aut, inf.pozo)
         elif opcion == "2":
             devolver_auto(usu_info, lista_usu)
@@ -507,10 +533,9 @@ def submenu_empresa():
         print("[4] Estadísticas generales")
         print("-------------------------------")
         print("[0] Volver al menú principal")
-
+        print(f"///POZO: u$d {inf.pozo}///")
         try: opcion : str = input("\nSeleccione una opción: ").strip()
         except: opcion : str = ""
-
         if opcion == "1":
             # Catalogo completo: tabla con pandas.
             ver_catalogo()

@@ -554,10 +554,16 @@ def agregar_auto():
     autos = _cargar_autos()
 
     # Se pide la patente y se valida que no exista (una patente es unica).
+<<<<<<< Updated upstream
     anio = _pedir_entero("Año: ", 2000, 2026)
     # Si se corto la entrada al pedir el año, se aborta el alta sin guardar.
     if anio is None:
         return
+=======
+    # RESUELTO (Req 1): se reemplazo el 'except: pass' por 'except EOFError' con retorno, de modo que 'patente' quede
+    # siempre definida (antes un input fallido la dejaba sin definir -> NameError).
+    anio = _pedir_entero("Año: ", 2000, 2026)
+>>>>>>> Stashed changes
     while True:
         try:
             if anio <= 2016:

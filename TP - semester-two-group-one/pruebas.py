@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 """
 Modulo: pruebas.py - Pruebas automaticas del sistema de la concesionaria.
 
@@ -751,3 +752,87 @@ class TestCasosLimite:
 if __name__ == "__main__":
     # Permite ejecutar la suite directamente: python pruebas.py
     raise SystemExit(pytest.main([__file__, "-v"]))
+=======
+import time
+import os
+
+class Arma:
+  def __init__(self,nombre,rareza,tipo,danio,cargador_max,tiempo_recarga):
+    self.nombre = nombre
+    self.rareza = rareza
+    self.tipo = tipo
+    self.danio = danio
+    self.cargador_max = cargador_max
+    self.balas = cargador_max
+    self.tiempo_recarga = tiempo_recarga
+    
+  def recargar(self):
+      if self.balas == self.cargador_max:
+        print('El arma ya tiene el cargador lleno')
+      else:
+        print(f'Recargando {self.nombre} {self.rareza} ... (espera {self.tiempo_recarga}s) ')
+        time.sleep(self.tiempo_recarga)
+        self.balas = self.cargador_max
+        print(f'Cargador lleno! {self.balas}/{self.cargador_max}')
+
+  def disparar(self):
+    if self.balas > 0:
+      self.balas -= 1
+      print('Disparaste una bala.')
+      print(f'Te quedan {self.balas}/{self.cargador_max}')
+    else:
+      print('Te quedaste sin balas')
+
+  def MostrarInfo(self):
+    print(f'-- {self.nombre} [{self.rareza}] --')
+    print(f'Tipo de municion : {self.tipo}')
+    print(f'Danio por disparo : {self.danio}')
+    print(f'Cargador : {self.balas}/{self.cargador_max}')
+    print('--'*20)
+
+class escopeta(Arma):
+  def disparar_cabeza(self):
+    if self.balas > 0: 
+      self.balas -= 1
+      danio_headshot = self.danio * 1.75
+      print(f'Critico en la cabeza! Danio causado : {danio_headshot} HP')
+    else:
+      print('No tienes balas para disparar')
+
+arma = Arma('Scar','Legendaria','Mediana',35,30,2)
+arma2 = escopeta('Tactica','Epica','Cartucho',70,8,1)
+
+arma_actual = arma
+
+opcion = ''
+while opcion != '0':
+
+  os.system('cls' if os.name == 'nt' else 'clear')
+
+  print('===Simulacion de FORTNITE===')
+  print('1. Ver info del arma')
+  print('2. Disparar')
+  print('3. Disparar (a la cabeza)')
+  print('4. Recargar')
+  print('0. Salir del programa')
+
+  opcion = input('Ingrese una opcion : ')
+
+  os.system('cls' if os.name == 'nt' else 'clear')
+
+  if opcion == '1':
+    arma_actual.MostrarInfo()
+  elif opcion == '2':
+    arma_actual.disparar()
+  elif opcion == '3':
+    if isinstance(arma_actual, escopeta):
+      arma_actual.disparar_cabeza()
+    else:
+      print('Este tipo de arma no soporta esos disparos...')
+  elif opcion == '4':
+    arma_actual.recargar()
+  elif opcion == 'q':
+    print('Saliendo...')
+
+  input('[ENTER] Para continuar.')
+>>>>>>> Stashed changes
