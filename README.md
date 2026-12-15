@@ -59,6 +59,10 @@ semester-two-group-one/
 │   ├── Modulos, Lambda & Typehints/       # PROG_31 y PROG_33.py (módulos)
 │   ├── json/                              # PROG_41.py (CRUD sobre JSON)
 │   ├── Ejercicios - Octavio Da Silva/     # Nivel_1.py (ejercicios varios)
+│   ├── Unidad 5 - Modulos Especiales (Colab)/   # Colab_Ej10.py, Colab_Ej12.py (NumPy, Matplotlib)
+│   ├── Unidad 6 - Archivos y Excepciones/       # PROG_34, 36, 37, 38, 40 y USO_EXCEPCIONES.py
+│   ├── Unidad 7 - CRUD JSON/                    # PROG_41.py, PROG_43.py
+│   ├── Unidad 8 - Recursividad/                 # PROG_44, 46, 47 y PROG_49.py
 │   └── TP - semester-two-group-one/       # Versión anterior del TP (legado)
 └── TP - semester-two-group-one/           # Trabajo Práctico integrador
     ├── menu.py                # Menú principal (usuario / empresa)
@@ -152,6 +156,40 @@ Cada enlace lleva al archivo con la resolución del ejercicio.
 | Ejercicio | Descripcion | Archivo |
 |-----------|-------------|---------|
 | Nivel_1 | Ejercicios varios (por ejemplo, factorial de n). | [Nivel_1.py](<Exercises-G1/Ejercicios - Octavio Da Silva/Nivel_1.py>) |
+
+### Unidad 5: Modulos Especiales (Colab)
+
+| Ejercicio | Descripcion | Archivo |
+|-----------|-------------|---------|
+| Colab_Ej10 | Álgebra matricial con NumPy: matriz 2×2, determinante, autovalores, inversa e identidad. | [Colab_Ej10.py](<Exercises-G1/Unidad 5 - Modulos Especiales (Colab)/Colab_Ej10.py>) |
+| Colab_Ej12 | Visualización con Matplotlib: barras, torta y dispersión (scatter) de datos. | [Colab_Ej12.py](<Exercises-G1/Unidad 5 - Modulos Especiales (Colab)/Colab_Ej12.py>) |
+
+### Unidad 6: Archivos y Excepciones
+
+| Ejercicio | Descripcion | Archivo |
+|-----------|-------------|---------|
+| PROG_34 | Leer llegaron.txt y salieron.txt para generar abandonaron.txt (conjuntos). | [PROG_34.py](<Exercises-G1/Unidad 6 - Archivos y Excepciones/PROG_34.py>) |
+| PROG_36 | Robot 10×10: mover en matriz y lanzar IndexError si choca con los bordes. | [PROG_36.py](<Exercises-G1/Unidad 6 - Archivos y Excepciones/PROG_36.py>) |
+| PROG_37 | Guardar insumos en insumos.txt, contar en diccionario y validar precios con ValueError. | [PROG_37.py](<Exercises-G1/Unidad 6 - Archivos y Excepciones/PROG_37.py>) |
+| PROG_38 | Leer cosecha.csv, armar matriz {id_arbol: {mes: peso}} y hallar manzanas más pesadas. | [PROG_38.py](<Exercises-G1/Unidad 6 - Archivos y Excepciones/PROG_38.py>) |
+| PROG_40 | Leer vivero.csv, agregar plantas en modo append y filtrar por urgencia de riego. | [PROG_40.py](<Exercises-G1/Unidad 6 - Archivos y Excepciones/PROG_40.py>) |
+| USO_EXCEPCIONES | Refactorizar programas con try-except (palíndromo, pares/impares, suma recursiva). | [USO_EXCEPCIONES.py](<Exercises-G1/Unidad 6 - Archivos y Excepciones/USO_EXCEPCIONES.py>) |
+
+### Unidad 7: CRUD JSON
+
+| Ejercicio | Descripcion | Archivo |
+|-----------|-------------|---------|
+| PROG_41 | CRUD sobre cosecha.json (crear, leer, editar y eliminar registros). | [PROG_41.py](<Exercises-G1/Unidad 7 - CRUD JSON/PROG_41.py>) |
+| PROG_43 | CRUD Vivero sobre vivero.json (crear, leer, resetear riego y eliminar plantas). | [PROG_43.py](<Exercises-G1/Unidad 7 - CRUD JSON/PROG_43.py>) |
+
+### Unidad 8: Recursividad
+
+| Ejercicio | Descripcion | Archivo |
+|-----------|-------------|---------|
+| PROG_44 | Función recursiva cuenta_regresiva(n) hasta "¡Despegue!". | [PROG_44.py](<Exercises-G1/Unidad 8 - Recursividad/PROG_44.py>) |
+| PROG_46 | Función recursiva potencia(base, exponente) sin ** ni math.pow(). | [PROG_46.py](<Exercises-G1/Unidad 8 - Recursividad/PROG_46.py>) |
+| PROG_47 | Función recursiva suma_lista(lista). | [PROG_47.py](<Exercises-G1/Unidad 8 - Recursividad/PROG_47.py>) |
+| PROG_49 | Función recursiva contar_caracter(texto, c). | [PROG_49.py](<Exercises-G1/Unidad 8 - Recursividad/PROG_49.py>) |
 
 ---
 
